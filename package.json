@@ -36,13 +36,13 @@
   "typings": "index.d.ts",
   "homepage": "https://github.com/cime/ngx-slim-loading-bar",
   "peerDependencies": {
-    "@angular/core": "^7.0.2"
+    "@angular/core": "^19.2.18"
   },
   "devDependencies": {
     "@angular/common": "^7.0.2",
     "@angular/compiler": "^7.0.2",
     "@angular/compiler-cli": "^7.0.2",
-    "@angular/core": "^7.0.2",
+    "@angular/core": "^19.2.18",
     "@angular/platform-browser": "^7.0.2",
     "@angular/platform-browser-dynamic": "^7.0.2",
     "@angular/platform-server": "^7.0.2",
